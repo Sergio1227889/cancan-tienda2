@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos Mayorista | CanCan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="/" class="logo">
+          🐾 CanCan
+          <span style="font-size: 0.6em; display: block; font-family: var(--font-heading); font-weight: 600; margin-top: -0.3rem;">Mayorista</span>
+        </a>
+        
+        <nav>
+          <a href="/">Inicio</a>
+          <a href="/productos.html">Productos</a>
+          <a href="/nosotros.html">Nosotros</a>
+          <a href="/contacto.html">Contacto</a>
+        </nav>
+        
+        <div class="header-actions">
+          <button class="cart-btn">
+            🛒 Carrito
+            <span class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section style="background: linear-gradient(135deg, var(--secondary), var(--primary)); color: white; padding: var(--spacing-xl) 0;">
+    <div class="container">
+      <h1>Catálogo de Productos</h1>
+      <p style="color: rgba(255, 255, 255, 0.9); margin-top: var(--spacing-md);">
+        Explora nuestro completo catálogo de juguetes para perros. Precios mayoristas garantizados.
+      </p>
+    </div>
+  </section>
+
+  <!-- FILTERS -->
+  <section style="padding: var(--spacing-lg) 0; background-color: #F8F9FA; border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div style="display: flex; gap: var(--spacing-md); align-items: center; flex-wrap: wrap;">
+        <label for="category-filter" style="font-weight: 600; margin: 0;">Filtrar por categoría:</label>
+        <select id="category-filter" style="padding: var(--spacing-sm) var(--spacing-md); border: 2px solid var(--border); border-radius: var(--radius); font-family: var(--font-body); font-size: 1rem;">
+          <option value="todos">Todos los productos</option>
+          <option value="pelotas">Pelotas</option>
+          <option value="cuerdas">Cuerdas</option>
+          <option value="goma">Juguetes de Goma</option>
+          <option value="masticables">Masticables</option>
+          <option value="peluches">Peluches</option>
+          <option value="packs">Packs Especiales</option>
+          <option value="interactivos">Interactivos</option>
+          <option value="accesorios">Accesorios</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="section-lg">
+    <div class="container">
+      <div class="products-grid" id="products-container"></div>
+    </div>
+  </section>
+
+  <!-- BULK ORDER SECTION -->
+  <section class="section-lg" style="background-color: #F0F4F8;">
+    <div class="container" style="text-align: center;">
+      <h2>¿Necesitas Pedidos en Cantidad?</h2>
+      <p style="color: #666; margin-bottom: var(--spacing-lg); max-width: 600px; margin-left: auto; margin-right: auto;">
+        Ofrecemos descuentos especiales para pedidos grandes. Contacta con nuestro equipo para obtener presupuestos personalizados.
+      </p>
+      <a href="/contacto.html" class="btn btn-primary">Solicitar Presupuesto Personalizado</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>CanCan Mayorista</h4>
+          <p>
+            Distribuidor oficial de juguetes para perros en España. Calidad, precio y servicio.
+          </p>
+          <p style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.6);">
+            📍 Madrid, España<br>
+            📞 +34 612 345 678<br>
+            ✉️ info@cancan-mayorista.es
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/productos.html">Productos</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><a href="mailto:info@cancan-mayorista.es">info@cancan-mayorista.es</a></li>
+            <li><a href="https://wa.me/34612345678" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terminos.html">Términos y Condiciones</a></li>
+            <li><a href="/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="/cookies.html">Política de Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 CanCan Mayorista. Todos los derechos reservados. | CIF: B12345678 | Empresa registrada en Madrid, España</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

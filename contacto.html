@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | CanCan Mayorista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="/" class="logo">
+          🐾 CanCan
+          <span style="font-size: 0.6em; display: block; font-family: var(--font-heading); font-weight: 600; margin-top: -0.3rem;">Mayorista</span>
+        </a>
+        
+        <nav>
+          <a href="/">Inicio</a>
+          <a href="/productos.html">Productos</a>
+          <a href="/nosotros.html">Nosotros</a>
+          <a href="/contacto.html">Contacto</a>
+        </nav>
+        
+        <div class="header-actions">
+          <button class="cart-btn">
+            🛒 Carrito
+            <span class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section style="background: linear-gradient(135deg, var(--secondary), var(--primary)); color: white; padding: var(--spacing-xl) 0;">
+    <div class="container">
+      <h1>Contacto</h1>
+      <p style="color: rgba(255, 255, 255, 0.9); margin-top: var(--spacing-md);">
+        Estamos aquí para ayudarte. Contáctanos por cualquiera de estos medios.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="section-lg">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-xl);">
+        <!-- CONTACT FORM -->
+        <div>
+          <h2>Envíanos un Mensaje</h2>
+          <form id="contact-form" style="margin-top: var(--spacing-lg);">
+            <div class="form-group">
+              <label for="name">Nombre *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Teléfono</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Empresa</label>
+              <input type="text" id="company" name="company">
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Asunto *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Selecciona un asunto</option>
+                <option value="presupuesto">Solicitar Presupuesto</option>
+                <option value="consulta">Consulta General</option>
+                <option value="soporte">Soporte Técnico</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Mensaje *</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Mensaje</button>
+          </form>
+        </div>
+        
+        <!-- CONTACT INFO -->
+        <div>
+          <h2>Información de Contacto</h2>
+          
+          <div style="background-color: #F0F4F8; padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-top: var(--spacing-lg);">
+            <div style="margin-bottom: var(--spacing-lg);">
+              <h3 style="margin-bottom: var(--spacing-sm); color: var(--primary);">📍 Ubicación</h3>
+              <p>
+                CanCan Mayorista<br>
+                Calle Principal 123<br>
+                28001 Madrid, España
+              </p>
+            </div>
+            
+            <div style="margin-bottom: var(--spacing-lg);">
+              <h3 style="margin-bottom: var(--spacing-sm); color: var(--primary);">📞 Teléfono</h3>
+              <p>
+                <a href="tel:+34612345678" style="color: var(--primary); font-weight: 600;">+34 612 345 678</a>
+              </p>
+            </div>
+            
+            <div style="margin-bottom: var(--spacing-lg);">
+              <h3 style="margin-bottom: var(--spacing-sm); color: var(--primary);">✉️ Email</h3>
+              <p>
+                <a href="mailto:info@cancan-mayorista.es" style="color: var(--primary); font-weight: 600;">info@cancan-mayorista.es</a>
+              </p>
+            </div>
+            
+            <div style="margin-bottom: var(--spacing-lg);">
+              <h3 style="margin-bottom: var(--spacing-sm); color: var(--primary);">💬 WhatsApp</h3>
+              <p>
+                <a href="https://wa.me/34612345678" target="_blank" style="color: var(--primary); font-weight: 600;">Chatear en WhatsApp</a>
+              </p>
+            </div>
+            
+            <div>
+              <h3 style="margin-bottom: var(--spacing-sm); color: var(--primary);">🕐 Horario</h3>
+              <p>
+                Lunes a Viernes: 09:00 - 18:00<br>
+                Sábado: 10:00 - 14:00<br>
+                Domingo: Cerrado
+              </p>
+            </div>
+          </div>
+          
+          <div style="background-color: #FFF3CD; padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-top: var(--spacing-lg); border-left: 4px solid #F59E0B;">
+            <p style="margin: 0; color: #856404;">
+              <strong>💡 Tip:</strong> Para respuestas más rápidas, contáctanos por WhatsApp o teléfono durante nuestro horario de atención.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section-lg" style="background-color: #F0F4F8;">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: var(--spacing-xl);">Preguntas Frecuentes</h2>
+      
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); box-shadow: var(--shadow-sm);">
+          <h3 style="margin-bottom: var(--spacing-md); color: var(--primary);">¿Cuál es la cantidad mínima de pedido?</h3>
+          <p>Las cantidades mínimas varían según el producto. Generalmente oscilan entre 10 y 50 unidades. Consulta en el catálogo o contáctanos para más información.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); box-shadow: var(--shadow-sm);">
+          <h3 style="margin-bottom: var(--spacing-md); color: var(--primary);">¿Cuánto tiempo tarda el envío?</h3>
+          <p>Procesamos los pedidos en 24 horas y realizamos envíos en 24-48 horas a toda España. El tiempo total depende de tu ubicación.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); box-shadow: var(--shadow-sm);">
+          <h3 style="margin-bottom: var(--spacing-md); color: var(--primary);">¿Ofrecen descuentos por volumen?</h3>
+          <p>Sí, ofrecemos descuentos especiales para pedidos grandes. Contacta con nuestro equipo para obtener un presupuesto personalizado.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); box-shadow: var(--shadow-sm);">
+          <h3 style="margin-bottom: var(--spacing-md); color: var(--primary);">¿Cuál es la política de devoluciones?</h3>
+          <p>Aceptamos devoluciones en 30 días desde la compra. Los productos deben estar en perfecto estado y sin usar.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <h3 style="margin-bottom: var(--spacing-md); color: var(--primary);">¿Aceptan pedidos personalizados?</h3>
+          <p>Sí, podemos hacer pedidos personalizados con tu logo o marca. Contacta con nosotros para discutir los detalles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>CanCan Mayorista</h4>
+          <p>
+            Distribuidor oficial de juguetes para perros en España. Calidad, precio y servicio.
+          </p>
+          <p style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.6);">
+            📍 Madrid, España<br>
+            📞 +34 612 345 678<br>
+            ✉️ info@cancan-mayorista.es
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/productos.html">Productos</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><a href="mailto:info@cancan-mayorista.es">info@cancan-mayorista.es</a></li>
+            <li><a href="https://wa.me/34612345678" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terminos.html">Términos y Condiciones</a></li>
+            <li><a href="/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="/cookies.html">Política de Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 CanCan Mayorista. Todos los derechos reservados. | CIF: B12345678 | Empresa registrada en Madrid, España</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      const company = document.getElementById('company').value;
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value;
+      
+      const whatsappMessage = `Hola CanCan,\n\nMe gustaría contactar con ustedes.\n\nNombre: ${name}\nEmail: ${email}\nTeléfono: ${phone}\nEmpresa: ${company}\nAsunto: ${subject}\n\nMensaje:\n${message}`;
+      
+      const whatsappUrl = `https://wa.me/34612345678?text=${encodeURIComponent(whatsappMessage)}`;
+      window.open(whatsappUrl, '_blank');
+    });
+  </script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

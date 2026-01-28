@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito | CanCan Mayorista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="/" class="logo">
+          🐾 CanCan
+          <span style="font-size: 0.6em; display: block; font-family: var(--font-heading); font-weight: 600; margin-top: -0.3rem;">Mayorista</span>
+        </a>
+        
+        <nav>
+          <a href="/">Inicio</a>
+          <a href="/productos.html">Productos</a>
+          <a href="/nosotros.html">Nosotros</a>
+          <a href="/contacto.html">Contacto</a>
+        </nav>
+        
+        <div class="header-actions">
+          <button class="cart-btn">
+            🛒 Carrito
+            <span class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section style="background: linear-gradient(135deg, var(--secondary), var(--primary)); color: white; padding: var(--spacing-xl) 0;">
+    <div class="container">
+      <h1>Tu Carrito de Compra</h1>
+    </div>
+  </section>
+
+  <!-- CART CONTENT -->
+  <section class="section-lg">
+    <div class="container">
+      <div id="empty-cart" style="text-align: center; padding: var(--spacing-2xl) var(--spacing-lg);">
+        <div class="empty-cart-icon">🛒</div>
+        <h2>Tu carrito está vacío</h2>
+        <p style="color: #666; margin-bottom: var(--spacing-lg);">
+          Aún no has agregado ningún producto. ¡Explora nuestro catálogo y comienza tu pedido!
+        </p>
+        <a href="/productos.html" class="btn btn-primary">Ir a Productos</a>
+      </div>
+      
+      <div class="cart-container" style="display: none;" id="cart-full">
+        <div class="cart-items" id="cart-items"></div>
+        
+        <div class="cart-summary" id="cart-summary"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO SECTION -->
+  <section class="section-lg" style="background-color: #F0F4F8;">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: var(--spacing-xl);">¿Cómo funciona el proceso?</h2>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg);">
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-md); font-weight: 800; color: var(--primary);">1</div>
+          <h3>Selecciona Productos</h3>
+          <p>Elige los juguetes que necesitas del catálogo. Respetamos cantidades mínimas mayoristas.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-md); font-weight: 800; color: var(--primary);">2</div>
+          <h3>Solicita Presupuesto</h3>
+          <p>Envía tu carrito por WhatsApp o email. Nuestro equipo confirmará disponibilidad.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2rem; margin-bottom: var(--spacing-md); font-weight: 800; color: var(--primary);">3</div>
+          <h3>Recibe tu Pedido</h3>
+          <p>Procesamos y enviamos en 24-48 horas. Envío asegurado a toda España.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>CanCan Mayorista</h4>
+          <p>
+            Distribuidor oficial de juguetes para perros en España. Calidad, precio y servicio.
+          </p>
+          <p style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.6);">
+            📍 Madrid, España<br>
+            📞 +34 612 345 678<br>
+            ✉️ info@cancan-mayorista.es
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/productos.html">Productos</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><a href="mailto:info@cancan-mayorista.es">info@cancan-mayorista.es</a></li>
+            <li><a href="https://wa.me/34612345678" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terminos.html">Términos y Condiciones</a></li>
+            <li><a href="/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="/cookies.html">Política de Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 CanCan Mayorista. Todos los derechos reservados. | CIF: B12345678 | Empresa registrada en Madrid, España</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

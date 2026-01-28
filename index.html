@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CanCan - Juguetes para Perros Mayorista | España</title>
+  <meta name="description" content="CanCan: Distribuidor mayorista de juguetes para perros en España. Precios competitivos, productos de calidad y envío rápido.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <a href="/" class="logo">
+          🐾 CanCan
+          <span style="font-size: 0.6em; display: block; font-family: var(--font-heading); font-weight: 600; margin-top: -0.3rem;">Mayorista</span>
+        </a>
+        
+        <nav>
+          <a href="/">Inicio</a>
+          <a href="/productos.html">Productos</a>
+          <a href="/nosotros.html">Nosotros</a>
+          <a href="/contacto.html">Contacto</a>
+        </nav>
+        
+        <div class="header-actions">
+          <button class="cart-btn">
+            🛒 Carrito
+            <span class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">✨ Distribuidor Oficial España</div>
+          <h1>Juguetes para Perros de Calidad Mayorista</h1>
+          <p class="hero-description">
+            Suministramos juguetes para perros de primera calidad a precios mayoristas. Ideal para tiendas, veterinarias y emprendedores.
+          </p>
+          
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Clientes</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Productos</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">24h</div>
+              <div class="stat-label">Envío</div>
+            </div>
+          </div>
+          
+          <div class="hero-actions">
+            <a href="/productos.html" class="btn btn-primary">Ver Catálogo →</a>
+            <a href="/contacto.html" class="btn btn-outline">Solicitar Presupuesto</a>
+          </div>
+        </div>
+        
+        <div class="hero-image">
+          🎾🦴🧸
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section-lg">
+    <div class="container">
+      <h2 style="text-align: center;">Productos Destacados</h2>
+      <p style="text-align: center; color: #999; margin-bottom: var(--spacing-xl); max-width: 600px; margin-left: auto; margin-right: auto;">
+        Descubre nuestra selección de juguetes más populares. Todos nuestros productos cumplen con estándares de seguridad internacionales.
+      </p>
+      
+      <div class="products-grid" id="products-container"></div>
+      
+      <div style="text-align: center; margin-top: var(--spacing-xl);">
+        <a href="/productos.html" class="btn btn-primary">Ver todos los productos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS SECTION -->
+  <section class="section-lg" style="background-color: #F0F4F8;">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: var(--spacing-xl);">¿Por qué elegir CanCan?</h2>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg);">
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2.5rem; margin-bottom: var(--spacing-md);">💰</div>
+          <h3>Precios Mayoristas</h3>
+          <p>Descuentos especiales a partir de cantidades mínimas. Márgenes de ganancia garantizados.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2.5rem; margin-bottom: var(--spacing-md);">📦</div>
+          <h3>Envío Rápido</h3>
+          <p>Entrega en 24-48 horas en toda España. Embalaje profesional y seguro.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2.5rem; margin-bottom: var(--spacing-md);">✅</div>
+          <h3>Calidad Garantizada</h3>
+          <p>Todos los productos cumplen normativas europeas de seguridad. Garantía de satisfacción.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2.5rem; margin-bottom: var(--spacing-md);">👥</div>
+          <h3>Atención Personalizada</h3>
+          <p>Equipo dedicado a resolver tus dudas. Asesoramiento sin compromiso.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2.5rem; margin-bottom: var(--spacing-md);">🔄</div>
+          <h3>Devoluciones Fáciles</h3>
+          <p>Política de devolución sin complicaciones. Reembolso garantizado en 7 días.</p>
+        </div>
+        
+        <div style="background-color: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 2.5rem; margin-bottom: var(--spacing-md);">🌟</div>
+          <h3>Productos Exclusivos</h3>
+          <p>Acceso a colecciones limitadas y productos de edición especial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section-lg">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-xl); align-items: center;">
+        <div>
+          <h2>Sobre CanCan</h2>
+          <p>
+            CanCan es el distribuidor mayorista de juguetes para perros más confiable de España. Desde 2018, trabajamos con cientos de tiendas, veterinarias y emprendedores para proporcionar productos de calidad a precios competitivos.
+          </p>
+          <p>
+            Nuestro compromiso es simple: productos de calidad, precios justos y servicio excepcional. Cada juguete que vendemos ha sido seleccionado cuidadosamente para garantizar la seguridad y diversión de los perros.
+          </p>
+          <a href="/nosotros.html" class="btn btn-primary" style="margin-top: var(--spacing-lg);">Conocer más</a>
+        </div>
+        <div style="text-align: center; font-size: 6rem;">
+          🐕‍🦺
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section-lg" style="background: linear-gradient(135deg, var(--secondary), var(--primary)); color: white;">
+    <div class="container" style="text-align: center;">
+      <h2 style="color: white;">¿Listo para comenzar tu negocio?</h2>
+      <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: var(--spacing-lg); font-size: 1.125rem;">
+        Únete a cientos de empresarios que ya confían en CanCan para sus suministros.
+      </p>
+      <a href="/productos.html" class="btn btn-secondary" style="background-color: white; color: var(--primary);">
+        Explorar Catálogo
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>CanCan Mayorista</h4>
+          <p>
+            Distribuidor oficial de juguetes para perros en España. Calidad, precio y servicio.
+          </p>
+          <p style="font-size: 0.875rem; color: rgba(255, 255, 255, 0.6);">
+            📍 Madrid, España<br>
+            📞 +34 612 345 678<br>
+            ✉️ info@cancan-mayorista.es
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/productos.html">Productos</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><a href="mailto:info@cancan-mayorista.es">info@cancan-mayorista.es</a></li>
+            <li><a href="https://wa.me/34612345678" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="/terminos.html">Términos y Condiciones</a></li>
+            <li><a href="/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="/cookies.html">Política de Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 CanCan Mayorista. Todos los derechos reservados. | CIF: B12345678 | Empresa registrada en Madrid, España</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
